@@ -39,11 +39,9 @@ I primarily work with **JavaScript, React, Next.js, and Flutter**, while constan
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-**Backend & Other Tools**
+**Other Tools**
 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-0175C2?style=for-the-badge&logo=telegram&logoColor=white)
 
 ---
 
@@ -53,14 +51,6 @@ I primarily work with **JavaScript, React, Next.js, and Flutter**, while constan
 - Modern React and Next.js ecosystem
 - Building scalable applications
 - Exploring new technologies and development workflows
-
----
-
-### 📊 GitHub Overview
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
