@@ -1,44 +1,77 @@
-# Sobhan Bahrami
+# Hey, I'm Sobhan 👋
 
-### Developer
+### Frontend & Android Developer
 
-*   🤝  I'm open to collaborating on interesting projects as a web developer
+I'm a Computer Engineering student passionate about building modern, intuitive, and meaningful digital experiences.
 
-### Skills
+I primarily work with **JavaScript, React, Next.js, and Flutter**, while constantly exploring new technologies, learning, and experimenting with different ideas.
 
-<p align="left">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="Javascript" /></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
+> Always curious. Always building. Always learning.
+
+---
+
+### ⚡ About Me
+
+- 💻 Focused on Frontend & Android Development
+- 🎓 Computer Engineering Student
+- 🚀 Interested in modern web technologies and mobile applications
+- 🌱 Always exploring new tools, technologies, and ideas
+- 🧠 I enjoy learning by building things
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages & Core**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Frontend Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Mobile Development**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+**Backend & Other Tools**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 🌱 Currently Exploring
+
+- Better frontend architecture & clean code
+- Modern React and Next.js ecosystem
+- Building scalable applications
+- Exploring new technologies and development workflows
+
+---
+
+### 📊 GitHub Overview
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+### 🤝 Let's Connect
+
+I'm always open to interesting ideas, collaborations, and conversations about technology.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+
+---
+
+<p align="center">
+  <i>"The best way to learn is to build."</i>
 </p>
-
----
-
-### Skill Levels
-
-![Python](https://img.shields.io/badge/Python-85%25-0891b2?style=flat-square&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-90%25-0891b2?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-90%25-0891b2?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-70%25-0891b2?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-55%25-0891b2?style=flat-square&logo=react&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-90%25-0891b2?style=flat-square&logo=tailwind-css&logoColor=white)
-
----
-
-### Student Achievements
-
-- 🏆 **3rd Place in Provincial Khwarizmi Programming Competitions**
-- 🏆 **1st Place in Provincial Cultural and Artistic Web Design Competitions**
-
----
-
-### Socials
-
-<p align="left">
-  <a href="https://www.instagram.com/itssobhan1387" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a>
-</p>
-
----
