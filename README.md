@@ -58,12 +58,9 @@ I primarily work with **JavaScript, React, Next.js, and Flutter**, while constan
 
 I'm always open to interesting ideas, collaborations, and conversations about technology.
 
-<p align="left">
-  <a href="https://t.me/itssobhan1387">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="22" alt="Telegram"/>
-  </a>
-  <a href="https://t.me/itssobhan1387">itssobhan1387</a>
-</p>
+<a href="https://t.me/itssobhan1387">
+  <img src="https://img.shields.io/badge/Telegram-%40itssobhan1387-0175C2?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+</a>
 
 ---
 
