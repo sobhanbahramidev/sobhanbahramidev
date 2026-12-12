@@ -1,4 +1,4 @@
-# Hey, I'm Sobhan 👋
+# Sobhan Bahrami
 
 ### Frontend & Android Developer
 
